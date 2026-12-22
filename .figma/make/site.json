@@ -1,0 +1,10 @@
+{
+  "description": "A responsive account access portal for users to register, sign in with two-factor authentication, manage security settings, and review active sessions.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
